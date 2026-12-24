@@ -3,7 +3,7 @@
     "quote": "Il volontariato è sempre in uscita, il cuore aperto, la mano tesa, le gambe pronte ad andare, uscire per incontrare, uscire per dare.....",
     "title": "Prendiamoci cura della nostra città.",
     "subtitle": "INSIEME possiamo essere parte attiva per rendere più bella Sestri Levante.",
-    "backgroundImage": "Sfondo.jpg"
+    "backgroundImage": "/images/Sfondo2.jpg"
   },
   "latestNews": {
     "label": "Ultimo Aggiornamento",
@@ -24,7 +24,7 @@
       "date": "2026-10-04",
       "status": "recenti",
       "description": "I nostri volontari sono stati coinvolti in prima linea per guidare gli atleti nel percorso cittadino, garantendo sicurezza, ristoro e accoglienza durante la celebre manifestazione podistica.",
-      "image": "Run1.jpg",
+      "image": "/images/Sfondo2.jpg",
       "images": [
         "/images/Run1.jpeg",
         "/images/Run2.jpeg"
@@ -185,19 +185,19 @@
     {
       "title": "Modulo Adesione Socio",
       "description": "Scheda di iscrizione ufficiale da compilare e firmare per la richiesta di ammissione all'ODV.",
-      "file": "Modulo_iscrizione.pdf",
+      "file": "/documents/Modulo_iscrizione.pdf",
       "icon": "pdf"
     },
     {
       "title": "Statuto dell'Associazione",
       "description": "Testo dello Statuto sociale registrato ed in vigore ai sensi del Codice del Terzo Settore.",
-      "file": "Statuto.pdf",
+      "file": "/documents/Statuto.pdf",
       "icon": "pdf"
     },
     {
       "title": "Informativa Privacy GDPR",
       "description": "Informativa sul trattamento dei dati personali dei soci e sostenitori dell'associazione ai sensi del GDPR.",
-      "file": "GDPR.pdf",
+      "file": "/documents/GDPR.pdf",
       "icon": "privacy"
     }
   ]
